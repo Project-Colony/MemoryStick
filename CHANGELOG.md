@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.4](https://github.com/Project-Colony/MemoryStick/compare/v0.2.3...v0.2.4) (2026-12-04)
+
+
+### Fixes
+
+* **deps:** bump jiff-core from 1.0.1 to 1.0.2 ([#36](https://github.com/Project-Colony/MemoryStick/issues/36)) ([464ab63](https://github.com/Project-Colony/MemoryStick/commit/464ab635d163913e8a6b0f1f41fce7c12f90af9c))
+* **deps:** bump the cargo-minor group across 1 directory with 6 updates ([#39](https://github.com/Project-Colony/MemoryStick/issues/39)) ([2827741](https://github.com/Project-Colony/MemoryStick/commit/2827741b523762b9311de3cd85f8034e0d5b2c87))
+* **deps:** bump wry from 0.57.3 to 0.57.4 ([#37](https://github.com/Project-Colony/MemoryStick/issues/37)) ([f861a0b](https://github.com/Project-Colony/MemoryStick/commit/f861a0be07743cde407eeb50f9ba87e7fff94847))
+
 ## [0.2.3](https://github.com/Project-Colony/MemoryStick/compare/v0.2.2...v0.2.3) (2026-11-24)
 
 
