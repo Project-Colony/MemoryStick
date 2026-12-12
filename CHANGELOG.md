@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.5](https://github.com/Project-Colony/MemoryStick/compare/v0.2.4...v0.2.5) (2026-12-12)
+
+
+### Fixes
+
+* **deps:** bump comrak from 0.59.0 to 1.2.0 ([#35](https://github.com/Project-Colony/MemoryStick/issues/35)) ([79fbe55](https://github.com/Project-Colony/MemoryStick/commit/79fbe555dc614fc9e875e843bc4147a8326ea0d4))
+* **deps:** bump the cargo-minor group with 13 updates ([#41](https://github.com/Project-Colony/MemoryStick/issues/41)) ([5cbda5f](https://github.com/Project-Colony/MemoryStick/commit/5cbda5f83e49f2a93390d5b5e0b5ba35b8ad2dc8))
+
 ## [0.2.4](https://github.com/Project-Colony/MemoryStick/compare/v0.2.3...v0.2.4) (2026-12-04)
 
 
