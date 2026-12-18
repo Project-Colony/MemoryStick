@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.6](https://github.com/Project-Colony/MemoryStick/compare/v0.2.5...v0.2.6) (2026-12-18)
+
+
+### Fixes
+
+* **deps:** bump chrono from 0.4.45 to 0.4.46 ([#45](https://github.com/Project-Colony/MemoryStick/issues/45)) ([3fb6623](https://github.com/Project-Colony/MemoryStick/commit/3fb6623b768bd29d4d0549eb876f04a43e722691))
+* **deps:** bump jiff from 1.1.0 to 1.1.1 ([#47](https://github.com/Project-Colony/MemoryStick/issues/47)) ([d503256](https://github.com/Project-Colony/MemoryStick/commit/d503256df4853d53fdf05576db4bfb1f143e9ab4))
+
 ## [0.2.5](https://github.com/Project-Colony/MemoryStick/compare/v0.2.4...v0.2.5) (2026-12-12)
 
 
