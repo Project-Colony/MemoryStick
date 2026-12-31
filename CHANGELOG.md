@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/Project-Colony/MemoryStick/compare/v0.2.6...v0.2.7) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** update zbus and zvariant for three security advisories ([#52](https://github.com/Project-Colony/MemoryStick/issues/52)) ([e05931f](https://github.com/Project-Colony/MemoryStick/commit/e05931fcf73e01420bd131cbd830dcb619ded27b))
+
 ## [0.2.6](https://github.com/Project-Colony/MemoryStick/compare/v0.2.5...v0.2.6) (2026-12-25)
 
 
