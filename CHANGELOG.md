@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.8](https://github.com/Project-Colony/MemoryStick/compare/v0.2.7...v0.2.8) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#56](https://github.com/Project-Colony/MemoryStick/issues/56)) ([94f225d](https://github.com/Project-Colony/MemoryStick/commit/94f225dd61b16bd9e6a3db683c9a89f7453f27c5))
+* **deps:** bump the cargo-minor group with 12 updates ([#55](https://github.com/Project-Colony/MemoryStick/issues/55)) ([db5c1a3](https://github.com/Project-Colony/MemoryStick/commit/db5c1a333c61cc2cba26d1f52cbfcec81f6bd254))
+* **deps:** bump zbus from 5.19.2 to 5.19.3 ([#58](https://github.com/Project-Colony/MemoryStick/issues/58)) ([2facc0c](https://github.com/Project-Colony/MemoryStick/commit/2facc0cdfd256e34c2893e62cc1db6d35641dcd7))
+* **deps:** bump zbus_macros from 5.19.2 to 5.19.3 ([#57](https://github.com/Project-Colony/MemoryStick/issues/57)) ([0c00b59](https://github.com/Project-Colony/MemoryStick/commit/0c00b594623d4ace2b966408f04472fa2462f0d9))
+
 ## [0.2.7](https://github.com/Project-Colony/MemoryStick/compare/v0.2.6...v0.2.7) (2026-12-31)
 
 
